@@ -12,6 +12,7 @@ import {
     ChevronDown,
     ChevronRight,
     X,
+    FileText,
 } from "lucide-react";
 
 const menuItems = [
@@ -37,6 +38,11 @@ const menuItems = [
             { title: "Danh sách", href: "/employees" },
             { title: "Thêm mới", href: "/employees/create" },
         ],
+    },
+    {
+        title: "Hợp đồng",
+        icon: FileText,
+        href: "/contracts",
     },
     {
         title: "Cài đặt",
