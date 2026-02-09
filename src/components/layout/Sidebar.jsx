@@ -12,6 +12,7 @@ import {
     ChevronDown,
     ChevronRight,
     X,
+    Briefcase,
 } from "lucide-react";
 
 const menuItems = [
@@ -36,6 +37,15 @@ const menuItems = [
         children: [
             { title: "Danh sách", href: "/employees" },
             { title: "Thêm mới", href: "/employees/create" },
+        ],
+    },
+    {
+        title: "Onboarding",
+        icon: Briefcase,
+        href: "/onboarding",
+        children: [
+            { title: "Danh sách kế hoạch", href: "/onboarding" },
+            { title: "Tạo kế hoạch", href: "/onboarding/create" },
         ],
     },
     {
