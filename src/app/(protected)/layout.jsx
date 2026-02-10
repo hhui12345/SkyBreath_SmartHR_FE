@@ -1,7 +1,10 @@
 import AdminLayout from "@/components/layout/AdminLayout";
 
 export const metadata = {
-    title: "Dashboard",
+    title: {
+        default: "Dashboard",
+        template: "%s | SmartHR"
+    },
 };
 
 export default function Layout({ children }) {

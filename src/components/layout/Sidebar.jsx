@@ -9,6 +9,7 @@ import {
     Building2,
     Users,
     Settings,
+    FileText,
     ChevronDown,
     ChevronRight,
     X,
@@ -19,6 +20,11 @@ const menuItems = [
         title: "Dashboard",
         icon: LayoutDashboard,
         href: "/dashboard",
+    },
+    {
+        title: "Onboarding",
+        icon: FileText,
+        href: "/onboarding",
     },
     {
         title: "Phòng ban",
